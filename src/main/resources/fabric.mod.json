@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "t1000",
+  "version": "${version}",
+  "name": "T-1000",
+  "description": "Жидкометаллический терминатор из Терминатора 2. Команда /t1000 превращает игрока.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.t1000.T1000Mod"
+    ],
+    "client": [
+      "com.t1000.T1000Client"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "t1000.mixins.json",
+      "environment": "client"
+    }
+  ]
+}
